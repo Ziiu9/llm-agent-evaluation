@@ -1,0 +1,6 @@
+-r requirements.txt
+anthropic
+google-generativeai
+openai
+python-dotenv
+tqdm
